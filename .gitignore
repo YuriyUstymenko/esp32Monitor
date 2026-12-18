@@ -1,0 +1,28 @@
+# VS Code и MicroPico
+.vscode/
+.micropico
+pymakr.conf
+
+# OpenCode (локальные данные и кэш, AGENTS.md оставляем в Git)
+.opencode/
+opencode.jsonc
+
+# Python (локальные проверки и кэш)
+__pycache__/
+*.py[cod]
+*.mpy
+.venv/
+venv/
+.pytest_cache/
+
+# Дампы прошивки и бинарные бэкапы ESP32
+*.bin
+*.elf
+*.map
+
+# Временные файлы и ОС
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
